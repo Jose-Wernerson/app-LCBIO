@@ -48,12 +48,23 @@ export const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-emerald-400 flex-shrink-0" />
-                <a 
-                  href={`tel:${mockData.founder.phone.replace(/\D/g, '')}`}
-                  className="text-gray-300 hover:text-emerald-400 transition-colors duration-200"
-                >
-                  {mockData.founder.phone}
-                </a>
+                <div className="flex items-center space-x-2">
+                  <a 
+                    href={`tel:${mockData.founder.phone.replace(/\D/g, '')}`}
+                    className="text-gray-300 hover:text-emerald-400 transition-colors duration-200"
+                  >
+                    {mockData.founder.phone}
+                  </a>
+                  <a
+                    href={`https://wa.me/5516991746495?text=Olá! Gostaria de saber mais sobre os serviços da LCBio.`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-green-500 hover:bg-green-600 text-white p-1 rounded transition-all duration-200 transform hover:scale-110"
+                    title="WhatsApp"
+                  >
+                    <MessageCircle className="w-3 h-3" />
+                  </a>
+                </div>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-emerald-400 flex-shrink-0" />
