@@ -161,10 +161,19 @@ export const ContactSection = () => {
                     <div className="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
                       <Phone className="w-6 h-6 text-emerald-600" />
                     </div>
-                    <div>
+                    <div className="flex-1">
                       <h4 className="font-semibold text-gray-900">Telefone</h4>
                       <p className="text-gray-600">{mockData.founder.phone}</p>
-                      <p className="text-sm text-gray-500">Disponível das 8h às 18h</p>
+                      <p className="text-sm text-gray-500 mb-2">Disponível das 8h às 18h</p>
+                      <a
+                        href={`https://wa.me/5516991746495?text=Olá! Gostaria de saber mais sobre os serviços da LCBio.`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center bg-green-500 hover:bg-green-600 text-white px-3 py-1 rounded-md text-sm transition-all duration-200 transform hover:scale-105"
+                      >
+                        <MessageCircle className="w-4 h-4 mr-1" />
+                        WhatsApp
+                      </a>
                     </div>
                   </div>
 
