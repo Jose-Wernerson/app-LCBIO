@@ -21,6 +21,7 @@ const LandingPage = () => {
       <ClientsSection />
       <ContactSection />
       <Footer />
+      <WhatsAppButton />
       <Toaster position="top-center" />
     </div>
   );
