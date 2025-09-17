@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Mail, MapPin, Linkedin, ExternalLink } from 'lucide-react';
+import { Phone, Mail, MapPin, MessageCircle, ExternalLink } from 'lucide-react';
 import { mockData } from './mock';
 
 export const Footer = () => {
