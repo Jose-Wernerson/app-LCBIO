@@ -68,13 +68,24 @@ export const Header = () => {
             >
               Clientes
             </button>
-            <Button 
-              onClick={() => scrollToSection('contato')}
-              className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg transition-all duration-200 transform hover:scale-105"
-            >
-              <Phone className="w-4 h-4 mr-2" />
-              Contato
-            </Button>
+            <div className="flex items-center space-x-3">
+              <a
+                href={`https://wa.me/5516991746495?text=Olá! Gostaria de saber mais sobre os serviços da LCBio.`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-green-500 hover:bg-green-600 text-white p-2 rounded-lg transition-all duration-200 transform hover:scale-105"
+                title="WhatsApp"
+              >
+                <MessageCircle className="w-4 h-4" />
+              </a>
+              <Button 
+                onClick={() => scrollToSection('contato')}
+                className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg transition-all duration-200 transform hover:scale-105"
+              >
+                <Phone className="w-4 h-4 mr-2" />
+                Contato
+              </Button>
+            </div>
           </nav>
 
           {/* Mobile Menu Button */}
